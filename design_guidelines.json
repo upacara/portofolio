@@ -1,0 +1,116 @@
+{
+  "theme": "Light + Dark Mode (Primary: Light)",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "design_philosophy": "Authority, clarity, function-first minimalism. Inspired by Awwwards minimalist portfolios and Swiss design. High contrast text, structural grids, and a single bold accent color. Content is the absolute hero.",
+  "typography": {
+    "font_family": {
+      "headings": "Satoshi, sans-serif",
+      "body": "'IBM Plex Sans', sans-serif",
+      "mono": "'IBM Plex Mono', monospace"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter leading-none",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight",
+      "h3": "text-2xl sm:text-3xl font-bold tracking-tight",
+      "h4": "text-xl font-bold",
+      "body": "text-base leading-relaxed",
+      "overline": "text-xs font-mono uppercase tracking-[0.2em] text-secondary"
+    },
+    "instruction": "Do not use Inter or generic fonts. Ensure Satoshi is loaded for headings and IBM Plex Sans for body."
+  },
+  "colors": {
+    "light": {
+      "background": "#FFFFFF",
+      "surface": "#F4F4F5",
+      "text_primary": "#09090B",
+      "text_secondary": "#71717A",
+      "primary": "#FF331F",
+      "primary_hover": "#D92615",
+      "border": "#E4E4E7"
+    },
+    "dark": {
+      "background": "#09090B",
+      "surface": "#18181B",
+      "text_primary": "#FAFAFA",
+      "text_secondary": "#A1A1AA",
+      "primary": "#FF331F",
+      "primary_hover": "#FF5C4D",
+      "border": "#27272A"
+    },
+    "rules": "Never use pure #000000. Use the accent color sparingly for CTAs and interactive highlights. High contrast is mandatory."
+  },
+  "layout_spacing": {
+    "section_padding": "py-24 md:py-32",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8",
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-4 gap-6"
+  },
+  "surface_styles": {
+    "public_cards": "bg-surface border border-border rounded-xl p-6 md:p-8 hover:-translate-y-1 transition-transform duration-300",
+    "dashboard_cards": "bg-surface border border-border rounded-lg p-6 shadow-sm",
+    "glass_header": "backdrop-blur-xl bg-background/80 border-b border-border z-50 sticky top-0"
+  },
+  "components_strategy": {
+    "public_site": "Use custom HTML/Tailwind. Prioritize raw, asymmetrical grid layouts. Avoid generic Shadcn cards for public portfolio items. Use Framer Motion for scroll reveals.",
+    "admin_dashboard": "Use Shadcn UI extensively (Sidebar, Tables, Dialogs for CRUD, Forms, Inputs, Buttons). Maintain strict grid structure."
+  },
+  "pages_and_sections": {
+    "public_portfolio": {
+      "header": "Sticky nav with Logo (John Asep), Nav Links (About, Skills, Projects, Experience, Contact), Light/Dark Toggle, and Admin Login link.",
+      "hero": "Asymmetrical layout. Large H1: 'John Asep / Full Stack Developer'. Monospace overline: 'AVAILABLE FOR WORK'. CTAs: 'Contact Me' (solid primary) and 'Download CV' (outline). Right side: Professional developer portrait.",
+      "about_me": "Two-column. Left: 'About' sticky heading. Right: Bio text mentioning BS in Computer Science, and basic info (Email, Phone, Location) in a minimal grid.",
+      "skills": "Bento grid style. Each skill category (Frontend, Backend, Tools) in its own structural box with minimal pill tags.",
+      "projects": "Tetris Grid (Mode A). Large images taking up variable span sizes (e.g., col-span-8, col-span-4). Project title and tech stack below image.",
+      "experience_education": "Minimalist vertical timeline. Left border line, with nodes for each entry. Clear date (monospace), Role, Company/School, and short description.",
+      "contact": "Clean form layout. Input fields with border-b only (underlined inputs) for a sophisticated look, or standard minimal inputs."
+    },
+    "admin_dashboard": {
+      "login": "Minimalist centered card, email/password. 'Admin Portal'.",
+      "layout": "Side navigation (Profile, Projects, Skills, Experience, Inbox, Logout). Top bar with breadcrumbs.",
+      "crud_views": "Data tables for listing items. 'Add New' button opens a Shadcn Dialog or side sheet with a form. Form fields for text, image URLs, descriptions."
+    }
+  },
+  "media_assets": {
+    "hero_portrait": {
+      "url": "https://images.unsplash.com/photo-1758534063829-a72058381e21?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBkZXZlbG9wZXIlMjBwb3J0cmFpdCUyMG1pbmltYWxpc3R8ZW58MHx8fHwxNzc2NjkzMjk5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Professional developer portrait for the hero section."
+    },
+    "project_1": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/ef713a13-a61f-44ce-b28a-948c6392b267/images/b548e13ae9c845d8d1566f911ceffefcaa2b1ef5a1a94676dbf61ed17e5cc2f2.png",
+      "description": "Dashboard project thumbnail."
+    },
+    "project_2": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/ef713a13-a61f-44ce-b28a-948c6392b267/images/5507bf50cffbad97beaa01c6d602384ea607b54a38181a2dde0fab8758d234a9.png",
+      "description": "Mobile app project thumbnail."
+    },
+    "project_3": {
+      "url": "https://images.pexels.com/photos/8408538/pexels-photo-8408538.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Website project thumbnail."
+    },
+    "abstract_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/ef713a13-a61f-44ce-b28a-948c6392b267/images/1aba1ade1ba554b1b187f9f92ae944b338e89afa61c846ae92879732a9fbbe58.png",
+      "description": "Subtle abstract texture for section backgrounds or dark mode."
+    }
+  },
+  "motion_and_interactions": {
+    "hover": "Subtle `-translate-y-1` on project cards. Buttons should have a slight scale effect (`active:scale-95`).",
+    "reveal": "Use framer-motion `initial={{ opacity: 0, y: 20 }}` `whileInView={{ opacity: 1, y: 0 }}` with `viewport={{ once: true }}` on section headers and grid items.",
+    "transitions": "Use `transition-all duration-300 ease-in-out` for color theme switching."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "usage": "Use for UI actions, social links, contact info, and admin dashboard sidebar."
+  },
+  "accessibility": {
+    "contrast": "Ensure text over primary button color has sufficient contrast. Use focus rings (`focus-visible:ring-2 focus-visible:ring-primary`) on all interactive elements.",
+    "testing": "All interactive elements must have `data-testid` attributes (e.g., `data-testid=\"contact-submit-button\"`)."
+  },
+  "instructions_to_main_agent": [
+    "Implement the theme toggle using Tailwind's `dark` mode class strategy.",
+    "Build the public site focusing on the Swiss design aesthetic: stark contrast, large typographic headers, and generous padding.",
+    "Do NOT use a generic Shadcn template for the public portfolio; build it custom. Use Shadcn for the Admin dashboard.",
+    "Admin routes must be protected (e.g., under `/admin`).",
+    "Ensure the hero image is contained nicely on mobile (`max-h-[60vh]`) and doesn't overwhelm the layout.",
+    "Use the provided image URLs exclusively for media assets."
+  ]
+}
